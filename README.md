@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,50:16213e,100:0f3460&height=180&section=header&text=Pritesh%20Karra&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=AI/ML%20Forward%20Deployed%20Engineer&descAlignY=55&descSize=18&descColor=e0e0e0&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,50:16213e,100:0f3460&height=180&section=header&text=Pritesh%20Karra&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=AI/ML%20Engineer&descAlignY=55&descSize=18&descColor=e0e0e0&animation=fadeIn" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3500&pause=1000&color=4A90D9&center=true&vCenter=true&multiline=false&width=600&lines=Building+AI+systems+that+ship+to+production;Data+Engineering+%C2%B7+Healthcare+MDM+%C2%B7+LLMOps;UNT+CS+%2B+AI%2FML+%E2%80%94+Summa+Cum+Laude" alt="Typing SVG" />
